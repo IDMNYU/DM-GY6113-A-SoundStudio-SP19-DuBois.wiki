@@ -71,6 +71,33 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 1 (1/31):** Introduction to the class.  Introduction to sound.  Intro to Max/MSP.
 
+**Week 2 (2/7):** Intro to the Serge Modular, and sound synthesis.
+
+**Week 3 (2/14):** Sampling and working digital audio files.
+
+**Week 4 (2/21):** Working with multi-channel audio and polyphony.
+
+**Week 5 (2/28):** Field trip to Sound Circuits @ Lincoln Center.
+
+**Week 6 (3/7):** MIDI, CV, and interfacing with the Serge from the computer.
+
+**Week 7 (3/14):** Midterm critique.
+
+**Week 8 (3/28):** Building hardware controllers.
+
+**Week 9 (4/4):** Time domain signal processing.
+
+**Week 10 (4/11):** Frequency domain signal processing.
+
+**Week 11 (4/18):** Code-based audio systems.
+
+**Week 12 (4/25):** Algorithmic composition and probabilistic systems.
+
+**Week 13 (5/2):** Audio analysis systems.
+
+**Week 14 (5/9):** Debugging for the final.
+
+FINAL PERFORMANCE TBA!!!
 
 Enjoy the class!
 
